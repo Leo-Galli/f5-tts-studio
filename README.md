@@ -14,7 +14,7 @@ Interactive TUI manager, installer, and launcher for [F5-TTS](https://github.com
 
 ## Quick Start
 ```bash
-git clone [https://github.com/Leo-Galli/f5-tts-studio.git](https://github.com/Leo-Galli/f5-tts-studio.git)
+git clone https://github.com/Leo-Galli/f5-tts-studio.git
 cd f5-tts-studio
 python f5_studio.py
 ```
